@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio| introduction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #333;
+            --dark-color: #212529;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Custom */
+        .navbar {
+            background-color: #102234 !important;
+        }
+
+        /*  navbar tog  */
+        .navbar-toggler {
+            border-color: #F8FAFC;
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* nav tog end */
+
+        /* text */
+        .navbar .nav-link {
+            color: #ddd;
+            transition: 0.3s ease;
+        }
+
+        .navbar .nav-link:hover {
+            color: #e9c8da;
+        }
+
+        /* active menu */
+        .navbar .nav-link.active {
+            color: #ffffff;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #b4c1da 0%, #e9ecef 100%);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(255, 254, 254, 0.1);
+        }
+
+        /* Section Title */
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 50px;
+            position: relative;
+            text-align: center;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 60px;
+            height: 4px;
+            background: var(--primary-color);
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Tools / Skills Card */
+        .tool-card {
+            border: none;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            background: #fff;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .tool-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes floating {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .tool-card img,
+        .tool-card i {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            /* Naik sedikit dan membesar */
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.08);
+            border-color: #0d6efd;
+            /* Berubah warna pinggiran kalau ada border */
+        }
+
+        .tool-card i {
+            font-size: 3.5rem;
+            color: var(--primary-color);
+        }
+
+        /* Certificate Card */
+        .cert-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .cert-card:hover {
+            transform: scale(1.02);
+        }
+
+        .cert-img {
+            height: 200px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        footer {
+            background: var(--dark-color);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">PORTFOLIO.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tools">Skills & Tools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Archivement">Archivement</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container">
+            <img src="Pop Cat GIF - Pop Cat Meme - Discover & Share GIFs.gif" class="rounded-circle profile-img mb-4" alt="Foto Profil">
+            <h1 class="display-4 fw-bold text-dark">Hello everyone!, I'M Nazwa putri lustiyana</h1>
+            <p class="lead text-secondary mb-4">A student passionate about Web Development and Software Engineering, with a strong interest in Database Management and AI Enginering. </p>
+            <div class="d-flex justify-content-center gap-3">
+
+                <a href="mailto:nazwaputri225@gmail.com" class="btn btn-outline-dark btn-lg px-4">Contact me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="py-5 bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-align-center">
+                    <h2 class="section-title text-center mb-4">About Me</h2>
+                    <p class="about-text font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #475569; /">
+                        I am a third-semester Information Systems student at Binus University with a strong
+                        interest in technology and digital development.
+                    I am passionate about learning how systems work and how technology can be used to solve
+                        real-world problems.
+                        Currently, I am developing my skills in programming, system analysis, and application
+                        development while continuously improving myself through academic projects and independent
+                        learning.
+                    </p>
+                    <hr class="mx-auto mt-3" style="width: 40px; height: 3px;  border: none; opacity: 1;">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ABOUTME END  -->
+
+   <!-- education  -->
+
+  <section id="education" class="pt-0 pb-5 bg-white" style="margin-top: -50px;"> 
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                
+                <h2 class="section-title mb-4" style="font-family: 'Fredoka', sans-serif; font-weight: 600;">Education</h2>
+                
+                <p style="font-family: 'Inter', sans-serif; 
+                          font-weight: 400; 
+                          font-size: 18px; 
+                          line-height: 1.8; 
+                          letter-spacing: 0.3px; 
+                          margin: 0;">
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <div class="row justify-content-center g-4">
+
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="width: 100%;">
+                <img src="download (1).jpg" class="card-img-top" alt="..." style="height: 200px; object-fit: contain; padding: 20px;">
+                <div class="card-body">
+                    <p class="card-text">SMA negeri 19 kota bekasi | 2019-2023</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="card" style="width: 100%;">
+                <img src="binus.png" class="card-img-top" alt="..." style="height: 200px; object-fit: contain; padding: 20px;">
+                <div class="card-body">
+                    <p class="card-text">UNDERGRADUATE INFORMATION SYSTEMS | 2023-present</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+    <!-- education end -->
+
+    <section id="tools" class="py-5">
+        <div class="container text-center">
+            <h2 class="section-title">Skills & Tools</h2>
+
+            <div class="row g-4 justify-content-center align-items-stretch">
+
+                <div class="col-6 col-md-2">
+                    <div class="card tool-card h-100 p-3 shadow-sm border-0">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL Logo" style="width: 2.5rem; height: auto; margin: 0 auto; display: block;">
+                        <h6 class="mt-2 small fw-bold">MySQL</h6>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card tool-card h-100 p-3 shadow-sm border-0">
+                        <i class="bi bi-code-slash" style="font-size: 2.5rem; color: #e34f26;"></i>
+                        <h6 class="mt-2 small fw-bold">HTML/CSS</h6>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card tool-card h-100 p-3 shadow-sm border-0">
+                        <img  src="images.jpg" style="width: 2.5rem; height: auto; margin: 0 auto; display: block;" alt="Microsoft Excel">
+                        <h6 class="mt-2 small fw-bold">Microsoft Excel</h6>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card tool-card h-100 p-3 shadow-sm border-0">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg"
+                            style="width: 2.5rem; height: auto; margin: 0 auto; display: block;" alt="VS Code">
+                        <h6 class="mt-2 small fw-bold">VS Code</h6>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card tool-card h-100 p-3 shadow-sm border-0">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
+                            style="width: 2.5rem; height: auto; margin: 0 auto; display: block;" alt="Python">
+                        <h6 class="mt-2 small fw-bold">Python</h6>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="Archivement" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Archivement</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card cert-card h-100">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top cert-img" alt="Sertifikat 1">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">Web Dasar</h5>
+                            <p class="card-text text-muted">Dicoding Academy|IDcamp - 2025</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card cert-card h-100">
+                        <img src="Screenshot 2026-02-25 093013.png" class="card-img-top cert-img" alt="Sertifikat 2">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">AI Engineer | Deep Learning</h5>
+                            <p class="card-text text-muted">Dicoding Academy - 2026</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card cert-card h-100">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top cert-img" alt="Sertifikat 3">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">UI/UX Design</h5>
+                            <p class="card-text text-muted">Udemy - 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">&copy; 2026 Nazwa putri lustiyana.</p>
+            <div class="fs-4">
+                <a href="#" class="text-white me-3"><i class="bi bi-github"></i></a>
+                <a href="https://www.linkedin.com/in/nazwa-putri-lustiyana-702045281/" target="_blank" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="https://www.instagram.com/naazwaahh?igsh=MTgxcGt4Z3hzNGV3ag==" target="_blank" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+</head>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<div class="card tool-card" data-aos="fade-up">
+</div>
+
+<body>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
